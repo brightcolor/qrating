@@ -6,6 +6,12 @@ The project follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Security
+
+- Backend: `express` 4.22.3, `body-parser` 1.20.9 (GHSA-27r3-jxmh-p828, high), `qs` 6.17.1, `joi` 17.13.9 (GHSA-4528-x5fx-h6hg, high), `nodemailer` 10.6.4, `vite` 7.3.8 (dev, high), `vitest` 4.1.12.
+- Frontend: `vite` 6.4.6 (dev, high: GHSA-698v-4r3x-3vcv, GHSA-r825-w8mm-5pxw, GHSA-587h-7wmj-h5pm).
+- Backend tests (463) and frontend tests (199) and build pass; `npm audit` for the backend reports 0 findings.
+
 ## [0.65.1] - 2026-10-09
 
 ### Security
